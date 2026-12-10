@@ -1,22 +1,21 @@
-### Olá, eu sou o Nytrevy 👋
+### Hi
 
-Construo **Agent Skills para o Claude**: ferramentas que fazem o modelo resolver tarefas reais com método, testes e
-evidência, não com chute. Foco em automação para desenvolvedores e em finanças e impostos no Brasil.
+I build **Agent Skills for Claude**: tools that enable models to solve real-world tasks through structured methods, testing, and evidence — not guesswork. My focus is on developer automation, finance, and taxation in Brazil.
 
 *I build tested Agent Skills for Claude: CI triage for developers, and tax and small-business tools for Brazil.*
 
-#### Projetos
+### Projects
 
-| Projeto | O que faz |
+| Project | What it does |
 |---|---|
-| [**ci-failure-triage**](https://github.com/Nytrevy/ci-failure-triage) | Diagnostica falhas do GitHub Actions: primeiro erro real, flaky ou regressão, causa raiz e a menor correção segura. 99% de acerto em 48 execuções de teste, 36/36 nos testes de segurança. |
-| [**mei-assistente**](https://github.com/Nytrevy/mei-assistente) | Lê o extrato do banco do MEI e gera relatório mensal, alerta de limite de faturamento, DASN-SIMEI e IR. Roda tudo localmente. |
-| [**elisao-fiscal-brasil**](https://github.com/Nytrevy/elisao-fiscal-brasil) | Planejamento tributário lícito no Brasil: IRPF, dividendos, MEI/Simples/Presumido, holding e reforma IBS/CBS, com simulador em Python. |
+| [**ci-failure-triage**](https://github.com/Nytrevy/ci-failure-triage) | Diagnoses GitHub Actions failures: identifies the first real error, flaky tests or regressions, root causes, and the smallest safe fix. 99% accuracy across 48 test runs, with 36/36 security tests passing. |
+| [**mei-assistente**](https://github.com/Nytrevy/mei-assistente) | Analyzes Brazilian MEI bank statements and generates monthly reports, revenue-limit alerts, DASN-SIMEI and income tax reports. Runs entirely locally. |
+| [**elisao-fiscal-brasil**](https://github.com/Nytrevy/elisao-fiscal-brasil) | Lawful tax planning in Brazil: personal income tax, dividends, MEI/Simples/Presumido, holding companies, and the IBS/CBS tax reform, with a Python-based simulator. |
 
-#### Como trabalho
+### How I Work
 
-- Cada skill tem testes unitários, CI e um benchmark contra o Claude sem a skill.
-- Segurança por padrão: leitura antes de ação, sem segredos nos logs, nada é alterado sem confirmação.
-- Releases versionadas, com changelog e o pacote `.skill` pronto para instalar.
+- Every skill includes unit tests, CI, and a benchmark against Claude without the skill.
+- Security by default: read before taking action, no secrets in logs, and no changes without confirmation.
+- Versioned releases with changelogs and ready-to-install `.skill` packages.
 
 **Stack:** Python · Bash · GitHub Actions · Claude / Agent Skills
