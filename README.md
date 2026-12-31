@@ -1,21 +1,35 @@
-### Hi
+# Nytrevy
 
-I build **Agent Skills for Claude**: tools that enable models to solve real-world tasks through structured methods, testing, and evidence — not guesswork. My focus is on developer automation, finance, and taxation in Brazil.
+I build **Agent Skills for Claude**: small, tested tools for software development, and for tax and small business in Brazil.
 
-*I build tested Agent Skills for Claude: CI triage for developers, and tax and small-business tools for Brazil.*
+## Featured: [OMNIPROOF](https://github.com/Nytrevy/omniproof)
 
-### Projects
+[![CI](https://github.com/Nytrevy/omniproof/actions/workflows/ci.yml/badge.svg)](https://github.com/Nytrevy/omniproof/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/Nytrevy/omniproof)](https://github.com/Nytrevy/omniproof/releases/latest)
+
+**Finds out what "done" means before an AI agent writes the code.** The agent shows you its guesses in one short message, you correct the wrong ones, and each line becomes a test.
+
+| 96 real changes to 35 open source projects, Claude Haiku | Without | With OMNIPROOF |
+|---|---|---|
+| Hidden tests failing (mean per task) | 28.4% | **19.7%** |
+| Tasks fully right | 50 | **57** |
+
+Two plain sentences in a `CLAUDE.md` did about as well, and on Claude Sonnet there was no measurable gain. The [README](https://github.com/Nytrevy/omniproof#benchmark) gives you the sentences and all the results.
+
+```
+/plugin install omniproof --marketplace Nytrevy/omniproof
+```
+
+## More skills
 
 | Project | What it does |
 |---|---|
-| [**ci-failure-triage**](https://github.com/Nytrevy/ci-failure-triage) | Diagnoses GitHub Actions failures: identifies the first real error, flaky tests or regressions, root causes, and the smallest safe fix. 99% accuracy across 48 test runs, with 36/36 security tests passing. |
-| [**mei-assistente**](https://github.com/Nytrevy/mei-assistente) | Analyzes Brazilian MEI bank statements and generates monthly reports, revenue-limit alerts, DASN-SIMEI and income tax reports. Runs entirely locally. |
-| [**elisao-fiscal-brasil**](https://github.com/Nytrevy/elisao-fiscal-brasil) | Lawful tax planning in Brazil: personal income tax, dividends, MEI/Simples/Presumido, holding companies, and the IBS/CBS tax reform, with a Python-based simulator. |
+| [**ci-failure-triage**](https://github.com/Nytrevy/ci-failure-triage) | Diagnoses failing GitHub Actions runs: the first real error, flaky test or regression, root cause, smallest safe fix |
+| [**mei-assistente**](https://github.com/Nytrevy/mei-assistente) 🇧🇷 | Reads the bank statement of a Brazilian micro-business (MEI) and writes monthly reports, limit alerts and tax return data, all on your computer |
+| [**elisao-fiscal-brasil**](https://github.com/Nytrevy/elisao-fiscal-brasil) 🇧🇷 | Lawful tax planning in Brazil: income tax, dividends, company regimes, holdings and the IBS/CBS reform |
 
-### How I Work
+## How I work
 
-- Every skill includes unit tests, CI, and a benchmark against Claude without the skill.
-- Security by default: read before taking action, no secrets in logs, and no changes without confirmation.
-- Versioned releases with changelogs and ready-to-install `.skill` packages.
+- Automated tests and CI in every project, and versioned releases.
+- Results are published even when they are not flattering.
 
-**Stack:** Python · Bash · GitHub Actions · Claude / Agent Skills
+**Stack:** Python · Bash · GitHub Actions · Claude Agent Skills
